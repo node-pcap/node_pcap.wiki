@@ -2,6 +2,6 @@ Welcome to the node_pcap wiki!
 
 h2. Projects using node-pcap
 
-* mediasniff : http://github.com/zimbatm/mediasniff
-* htracr : https://github.com/mnot/htracr/
-* xmpp-trace : https://github.com/athoune/node-xmpp-trace
+* [mediasniff](http://github.com/zimbatm/mediasniff)
+* [htracr](https://github.com/mnot/htracr/)
+* [xmpp-trace](https://github.com/athoune/node-xmpp-trace)
