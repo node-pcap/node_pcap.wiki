@@ -2,6 +2,7 @@ Welcome to the node_pcap wiki!
 
 h2. Projects using node-pcap
 
+* "KickThemOut":https://github.com/roccomuso/kickthemout
 * "mediasniff":http://github.com/zimbatm/mediasniff
 * "htracr":https://github.com/mnot/htracr/
 * "xmpp-trace":https://github.com/athoune/node-xmpp-trace
